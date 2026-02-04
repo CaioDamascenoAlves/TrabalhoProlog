@@ -43,7 +43,7 @@ cd <diretório_extraído>
 
 **Opção 2: Clonar do repositório Git**
 ```bash
-git clone <url_do_repositorio>
+git clone https://github.com/CaioDamascenoAlves/TrabalhoProlog
 cd <diretório_do_projeto>
 ```
 
